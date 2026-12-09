@@ -1,0 +1,1 @@
+# Majoi7.github.io
